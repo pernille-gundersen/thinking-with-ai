@@ -1,0 +1,4 @@
+scenario,sheet_customers,sheet_mean_wait,sheet_met,sim_mean_wait,sim_ci95_half,sim_daily_p5,sim_daily_p95,sim_days_met_pct,sheet_workload_min,sim_workload_mean,sheet_workload_percentile,sheet_12to14_workload,sim_12to14_mean,sheet_12to14_percentile,sheet_rank_among_sim_waits
+Core,205,2.1,True,1.53,0.23,0.35,3.87,98.0,1139.85,1155.52,43.0,535.13,433.51,87.0,79.0
+PeakDay,270,2.41,True,8.53,1.39,1.9,22.54,42.0,1485.64,1545.86,33.0,552.13,577.77,38.0,10.0
+LongService,205,3.8,True,5.59,1.03,1.35,16.06,62.0,1492.7,1448.08,62.0,602.16,542.11,77.0,44.0

@@ -1,0 +1,14 @@
+Test,What it checks,Expected,Actual,Result
+T1,"Mini_Test, 1 teller, FCFS (hand-calculated)","total 159.5, max 23.5, 8 of 12 > 10 min","total 159.5, max 23.5, 8 of 12 > 10 min",PASS
+T2,"Mini_Test, 2 tellers, FCFS (hand-calculated)","total 21.5, max 4.5, 0 > 10 min","total 21.5, max 4.5, 0 > 10 min",PASS
+T3,"Own 4-customer case, FCFS order",A0 B4 C8 D12,A0 B4 C8 D12,PASS
+T4,"Same case, priority: D jumps queue but A is not interrupted",A0 D2 B9 C13,A0 D2 B9 C13,PASS
+T5,"Extra shift ends mid-service: teller finishes customer, then leaves",paid 242 min,paid 242 min,PASS
+T6,Arrivals at 15:59 are all served after closing; overtime paid,"3 served, paid 449 min","3 served, paid 449 min",PASS
+T7,Teller starting at 10:00 serves a customer waiting since 09:30,wait 30,wait 30,PASS
+T8,Shift shorter than 4 hours is rejected,ValueError,ValueError,PASS
+T9,Seven tellers at once (only six counters) is rejected,ValueError,ValueError,PASS
+T10,Unknown queue rule is rejected,ValueError,ValueError,PASS
+T11,Empty dataset runs without crashing; cost still reported,"0 customers, cost $336","0 customers, cost $336",PASS
+T12,"Every customer served exactly once, no negative waits (3 sheets x all strategies x 2 rules)",true in all 42 runs,true,PASS
+T13,Loader matches the workbook's Data Profile sheet (Core),"205, 5.56, 4","205, 5.56, 4",PASS
